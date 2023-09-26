@@ -31,7 +31,7 @@ Er zijn een aantal doelstellingen voor deze opdracht:
 * Het Dashboard maakt gebruik van SvelteKit en Hygraph.
 * Er wordt content getoond vanuit de API en de CMS. Elke Interceptor heeft zowel data uit de API als content uit de CMS nodig.
 * Alle data uit de API wordt gevisualiseerd in het Dashboard (er is meer data in de API dan nu in het Dashboard wordt weergegeven)
-* Bedenk hoe de API nog waardevoller kan worden. Welke data is nog meer relevant? Dit voegen wij dat toe aan de API.
+* Bedenk hoe de API nog waardevoller kan worden. Welke data is nog meer relevant? Dit wordt dan toegevoegd aan de API door Martijn.
 * Bonus: Het dashboard voelt "smooth" en "App like"aan
 
 
