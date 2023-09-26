@@ -1,8 +1,11 @@
 [1. Contactgegevens](https://github.com/fdnd-task/the-client-briefing-debriefing/blob/main/docs/INSTRUCTIONS.md#1-contactgegevens)
 
 Bedrijfsnaam: Ocean cleanup
-Contactpersoon: Martijn Nieuwuhisen 
+
+Contactpersoon: Martijn Nieuwenhuizen 
+
 Datum aanvraag: 25-9-23
+
 Datum oplevering: 11-10-23
 
 
@@ -39,14 +42,24 @@ We gaan een informatief dashboard, gemaakt met Sveltekit, opleveren in de huisst
 
 
 [7. Randvoorwaarden](https://github.com/fdnd-task/the-client-briefing-debriefing/blob/main/docs/INSTRUCTIONS.md#7-randvoorwaarden)
-Wat hoort niet bij de oplevering? - Geen hele nieuw layout
-- we werken niet vanuit userstorys
-Wat is de planning van het project? - Oplevering wo 11-10
-Wat is noodzakelijk om te kunnen starten met de opdracht? - Werkomgeving klaarzetten - Highgraph via school
-Welke systemen, technieken of expertise zijn nodig? - Sveltekit highgraph HTML CSS JS CMS en API kennis
-Welke specificaties en eisen stelt het bedrijf aan de oplevering? -Data visueel in dashboard
-Zijn er obstakels denkbaar die extern liggen? Tessa: ruimte voor afwezigheid (+ evt. taken overnemen) i.v.m. uitvaart oma
-...
+
+Bij deze opdracht werken we met doelen in plaats van userstories. We maken geen gehele nieuwe layout. De oplevering zal zijn op 11 october. 
+
+De systemen, technieken en expertise die we gaan gebruiken zijn:
+* Sveltekit
+* Svelte
+* Hygraph (dat meerdere mensen erin kunnen werken wordt geregeld via school)
+* HTML
+* CSS
+* JavaScript
+* API 
+
+De data uit de API zal visueel terug te vinden zijn in het dashboard.
+We gaan op de woensdagen standups houden met Martijn om te bespreken hoe het met de opdracht gaat.
+
+Eventuele obstakels: 
+* Tessa: ruimte voor afwezigheid (+ evt. taken overnemen) i.v.m. uitvaart oma
+
 
 
 [8. Gebruikers van het eindresultaat](https://github.com/fdnd-task/the-client-briefing-debriefing/blob/main/docs/INSTRUCTIONS.md#8-gebruikers-van-het-eindresultaat)
