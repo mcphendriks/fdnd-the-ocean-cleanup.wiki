@@ -70,3 +70,9 @@ Het dashboard wat we gaan maken is bedoeld voor iedereen die over de Ocean Clean
 ## Relatie met andere projecten
 
 Het dashboard zal onderdeel zijn van de Ocean Cleanup website.
+
+## Bevestiging Martijn 
+
+<img width="600" alt="Screenshot 2023-09-28 at 13 58 32" src="https://github.com/mcphendriks/fdnd-the-ocean-cleanup/assets/106346778/baf15ac7-ce8c-4ad8-a6a1-cf4ec67c1c9d">
+
+
